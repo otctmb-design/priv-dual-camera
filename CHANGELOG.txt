@@ -1,0 +1,36 @@
+Priv - records the front and back cameras at the same time.
+- Plain Java, Camera2 + two MediaRecorders, no libraries, no internet permission.
+- Saves Priv_<date>_back.mp4 (with sound) and Priv_<date>_front.mp4 to Movies/Priv.
+- Build: ./build.sh (Ubuntu packages listed at the top of the script). Makes its own debug key on first run.
+
+
+Version 3 (Dec 17)
+- Fix: the back camera video no longer turns green after the screen locks (a hidden
+  stand-in keeps the camera set up the same way while the screen is off).
+- Settings: Record sound on/off, resolution (720p/1080p), frame rate (24/30/60),
+  bitrate (6/12/20/40 Mbps), steady video, smaller files (H.265).
+- Flash button (bottom right) turns the back light on or off, also while recording.
+- If the phone can't do a choice with both cameras, Priv drops to 30 fps, then 720p,
+  and says so on screen.
+
+Version 4 (Dec 17)
+- Renamed to Priv, new letter-P icon. New videos save to Movies/Priv (older ones stay in Movies/BothCam).
+
+Version 5
+- Private vault: new videos and photos stay inside Priv, out of the Gallery (vault button, bottom left). Uninstalling Priv deletes the vault.
+- Fingerprint lock for the vault and settings. Never asks for the phone's PIN.
+- Hide from recent apps and block screenshots (on by default).
+- Priv button for the pull-down quick settings.
+- Auto-stop timer (10, 30, 60 min) and stop at 5% battery or under 300 MB space.
+- Space left shown under the timer.
+- Pinch to zoom the back camera; tap the zoom number for 1x.
+- Always-on autofocus while recording (where the camera supports it).
+- Date and time saved in each file's details (no stamp on the picture).
+- Photo button (bottom right): one 720p picture from each camera.
+
+Version 6
+- Settings choices are pill buttons that share one row, so nothing is cut off or stacked.
+- Resolution: 720p, 1080p, 1440p and 4K, showing only sizes both cameras can record. If a start fails, Priv steps down one size for that video only.
+- Bitrate: Auto (default; 20 for 1080p, 50 for 4K, more at 60fps), 10, 20, 40, 80.
+- Size and frame rate in use show next to the timer while recording.
+- Zoom level and which preview is big are remembered. All settings were already saved between uses.

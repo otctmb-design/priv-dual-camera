@@ -1,0 +1,11 @@
+# Signing keys stay private. Never upload these.
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+
+# Build output
+build/
+*.apk
+*.dex
